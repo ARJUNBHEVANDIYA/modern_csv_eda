@@ -51,3 +51,12 @@ A Streamlit app that turns an uploaded CSV into an interactive exploratory data 
 - If the file does not parse correctly, change the encoding or delimiter in the sidebar.
 - Large scatterplots are sampled to keep the interface responsive.
 - The app does not upload your CSV to a separate analytics service; processing happens in the Streamlit app process.
+
+## Deploy to Vercel
+
+The original Streamlit interface is still available locally with `streamlit run app.py`.
+The Vercel deployment uses the compatible FastAPI entry point at `api/index.py`.
+
+1. Push this repository to GitHub.
+2. Import the repository in Vercel.
+3. Use the default project settings; `vercel.json` routes requests to the FastAPI app.
